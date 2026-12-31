@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publishing for the Pickle</title>
+<meta name="claude:search" content="A parody ranking site for academic philosophy. It lists the authors who can spell PICKLE with words from their paper titles, using real journal data from 1992 to 2024. Visitors look up any author to see whether they have pickled, open each pickle, and paste in their own titles to check them. Bright brine-yellow and dill-green page with a drawn jar of gherkins.">
+<meta name="description" content="A guide to who in philosophy has spelled PICKLE with the words in their paper titles.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='10' y='1' width='13' height='30' rx='6.5' transform='rotate(18 16 16)' fill='%234f7d24'/%3E%3Cg fill='%23dbe64f'%3E%3Ccircle cx='18' cy='8' r='1.4'/%3E%3Ccircle cx='14' cy='15' r='1.4'/%3E%3Ccircle cx='16' cy='23' r='1.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Shrikhand&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1709);--ink:light-dark(#17260d,#eef3cf);--soft:light-dark(#52613f,#b4c194);--line:light-dark(#d5dcc3,#33432199);--brine:light-dark(#dbe64f,#24350f);--dill:#214516;--red:light-dark(#c9271b,#ff7a66);--lime:#dbe64f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Shrikhand,Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,46px)}h3{font-size:20px;line-height:1.25;margin:0 0 6px}
+p{margin:0 0 14px;max-width:66ch}a{color:inherit;text-underline-offset:3px}
+.band{padding-block:clamp(36px,5vw,72px)}.band>*{max-width:1160px;margin-inline:auto;width:calc(100% - max(10vw,32px))}
+.band>p{padding-right:max(0px,calc(100% - 68ch))}
+.brine{background:var(--brine)}.dill{background:var(--dill);color:#f3f7d6}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,4vw,56px)}
+.note{font-size:15px;color:var(--soft)}.dill .note{color:#c9d8a4}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px;border-radius:4px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<!-- All the wording is in this file as ordinary text. To change a sentence, find it and type over it, or open edit-text.html. The numbers in the text are typed in by hand. -->
+
+<style>
+nav.band{padding-block:10px 0;background:var(--brine);font-weight:600;font-size:15px}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero{padding-block:10px clamp(28px,4vw,56px)}
+.hero>div{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(20px,4vw,60px);align-items:center}
+.hero h1{font-size:clamp(42px,7vw,76px);margin-bottom:20px}
+.hero p{font-size:clamp(17px,1.7vw,20px)}
+.hero svg{width:100%;height:auto;display:block;max-height:74vh}
+.figs{display:flex;flex-wrap:wrap;gap:10px 32px;margin:22px 0 0;padding:0;list-style:none}
+.figs b{display:block;font-size:30px;line-height:1.1;font-weight:800}
+@media(max-width:640px){.hero>div{grid-template-columns:1fr}.hero svg{max-width:420px;margin:auto}}
+</style>
+<nav class="band"><div style="display:flex;flex-wrap:wrap;gap:0 22px">
+<a href="#lookup">Look someone up</a><a href="#pickle">The pickle</a><a href="#ranking">Ranking</a><a href="#yours">Your titles</a><a href="#k">The K problem</a><a href="#context">Further context</a><a href="#why">Why?</a><a href="#method">Method</a>
+</div></nav>
+<header class="band brine hero"><div>
+<div>
+<h1>Publishing for the Pickle</h1>
+<p>Publishing for the Pickle (PFTP) is a guide to who in philosophy has spelled PICKLE with the words in their paper titles. It tracks one public marker of standout published work. That marker is PICKLE.</p>
+<ul class="figs"><li><b>842</b>picklers</li><li><b>39,468</b>authors checked</li><li><b>92,177</b>articles, 1992–2024</li></ul>
+<p style="margin:22px 0 0;font-size:15px">This is a parody. The people, papers and numbers are real.</p>
+</div>
+<svg viewBox="0 0 480 520" role="img" aria-label="A jar of six gherkins, each marked with one letter, spelling PICKLE">
+<defs>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#a5c64a"/><stop offset=".35" stop-color="#6d9a2f"/><stop offset="1" stop-color="#376219"/></linearGradient>
+<linearGradient id="b" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#eef29a"/><stop offset="1" stop-color="#b4c23a"/></linearGradient>
+<linearGradient id="l" x1="0" x2="1"><stop offset="0" stop-color="#ee5140"/><stop offset=".5" stop-color="#d42b1f"/><stop offset="1" stop-color="#961a11"/></linearGradient>
+<clipPath id="c"><rect x="52" y="112" width="376" height="380" rx="48"/></clipPath>
+</defs>
+<ellipse cx="250" cy="494" rx="212" ry="16" fill="#17260d" opacity=".28"/>
+<rect x="82" y="80" width="316" height="50" fill="#f7fbdc" opacity=".75"/>
+<rect x="52" y="112" width="376" height="380" rx="48" fill="#f7fbdc" opacity=".8"/>
+<g clip-path="url(#c)">
+<rect x="52" y="148" width="376" height="350" fill="url(#b)"/>
+<path d="M52 148h376v7H52z" fill="#fbfddc"/>
+<g stroke="#2f5a1e" stroke-width="3" fill="none" stroke-linecap="round"><path d="M118 190q6-20-4-34M118 178l-12-8M117 170l10-9M362 200q-8-22 6-42M361 186l-13-7M361 178l12-8M240 176q4-10 0-20M240 170l-10-6M240 168l10-7"/></g>
+<g font-family="Shrikhand,Georgia,serif" font-size="44" text-anchor="middle" fill="#fdffe6">
+<g transform="translate(91 488) rotate(-2)"><rect x="-29" y="-300" width="58" height="320" rx="29" fill="url(#g)"/><g fill="#2f5a1e" opacity=".55"><circle cx="14" cy="-276" r="3"/><circle cx="-14" cy="-196" r="3"/><circle cx="16" cy="-176" r="3"/></g><text y="-218">P</text></g>
+<g transform="translate(151 488) rotate(1)"><rect x="-28" y="-276" width="56" height="300" rx="28" fill="url(#g)"/><g fill="#2f5a1e" opacity=".55"><circle cx="-13" cy="-252" r="3"/><circle cx="15" cy="-180" r="3"/></g><text y="-202">I</text></g>
+<g transform="translate(211 488) rotate(-1)"><rect x="-29" y="-312" width="58" height="330" rx="29" fill="url(#g)"/><g fill="#2f5a1e" opacity=".55"><circle cx="13" cy="-286" r="3"/><circle cx="-15" cy="-272" r="3"/><circle cx="-14" cy="-190" r="3"/></g><text y="-226">C</text></g>
+<g transform="translate(271 488) rotate(2)"><rect x="-29" y="-288" width="58" height="310" rx="29" fill="url(#g)"/><g fill="#2f5a1e" opacity=".55"><circle cx="-12" cy="-262" r="3"/><circle cx="16" cy="-184" r="3"/></g><text y="-210">K</text></g>
+<g transform="translate(331 488) rotate(-1)"><rect x="-28" y="-306" width="56" height="326" rx="28" fill="url(#g)"/><g fill="#2f5a1e" opacity=".55"><circle cx="14" cy="-280" r="3"/><circle cx="-14" cy="-190" r="3"/></g><text y="-220">L</text></g>
+<g transform="translate(390 488) rotate(2)"><rect x="-28" y="-280" width="56" height="300" rx="28" fill="url(#g)"/><g fill="#2f5a1e" opacity=".55"><circle cx="-14" cy="-254" r="3"/><circle cx="13" cy="-178" r="3"/></g><text y="-204">E</text></g>
+</g>
+<g fill="#4a3a1c"><circle cx="122" cy="478" r="5"/><circle cx="182" cy="484" r="5"/><circle cx="300" cy="481" r="5"/><circle cx="240" cy="166" r="4"/><circle cx="300" cy="172" r="4"/></g>
+<path d="M52 344h376v104H52z" fill="#fff"/><path d="M52 351h376v5H52zM52 436h376v5H52z" fill="#d42b1f"/>
+<text x="240" y="398" text-anchor="middle" font-family="Shrikhand,Georgia,serif" font-size="36" fill="#17260d">842 philosophers</text>
+<text x="240" y="424" text-anchor="middle" font-family="Figtree,sans-serif" font-weight="600" font-size="17" fill="#17260d">Keep out of reach of deans</text>
+</g>
+<path d="M66 168q-5 60 0 146" stroke="#fff" stroke-width="7" stroke-linecap="round" fill="none" opacity=".6"/>
+
+<rect x="52" y="112" width="376" height="380" rx="48" fill="none" stroke="#fff" stroke-width="4" opacity=".75"/>
+<rect x="64" y="28" width="352" height="64" rx="13" fill="url(#l)"/><path d="M64 76h352v4a13 13 0 0 1-13 12H77a13 13 0 0 1-13-12z" fill="#7e140c" opacity=".55"/>
+<path d="M92 40v32M120 40v32M148 40v32M176 40v32M204 40v32M232 40v32M260 40v32M288 40v32M316 40v32M344 40v32M372 40v32" stroke="#7e140c" stroke-width="3" opacity=".4"/><path d="M78 36h250" stroke="#ffb3a6" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+</svg>
+</div></header>
+
+<style>
+#lookup .two{align-items:start;margin-top:18px}
+.find{display:block;width:100%;font:inherit;font-size:20px;padding:12px 22px;min-height:58px;border-radius:29px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);margin:8px 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{margin:0;min-height:44px;padding:8px 18px;border-radius:22px;background:var(--brine);color:var(--ink);font-size:16px;text-align:left}
+.chips button:hover{text-decoration:underline;text-underline-offset:3px}
+.verdict{font:400 clamp(44px,6vw,64px)/1 Shrikhand,Georgia,serif;margin:0 0 10px}
+#who .jar{margin-top:14px}#who .jar+.jar{border-top:2px solid var(--line);padding-top:12px}
+#who .none>span{color:var(--soft)}
+.mode{border:0;padding:0;margin:26px 0 0}.mode legend{font-weight:600;padding:0;margin-bottom:8px}
+.mode label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:0 12px;align-items:start;padding:10px 0;min-height:44px;cursor:pointer}
+.mode input{width:22px;height:22px;margin:2px 0 0;accent-color:#4f7d24}.mode b{display:block}
+.jar.pot li{grid-template-columns:minmax(0,1fr);gap:4px;padding:10px 0}.pot .ls{display:flex;flex-wrap:wrap;gap:5px}
+.pot .ls b{font:400 20px/34px Shrikhand,Georgia,serif;width:34px;height:34px;text-align:center;border-radius:17px;background:#4f7d24;color:#fdffe6}
+.pot .none .ls b{background:none;box-shadow:inset 0 0 0 2px currentColor;color:var(--red)}
+</style>
+<section class="band" id="lookup">
+<h2>Has your philosopher pickled?</h2>
+<div class="two">
+<div>
+<p>Look up any of the 39,468 authors in our records, whether or not they have pickled.</p>
+<label for="q" style="font-weight:600">Author’s name</label>
+<input class="find" id="q" type="search" placeholder="Surname, or full name" autocomplete="off" spellcheck="false">
+<div class="chips" id="hits"></div>
+<fieldset class="mode">
+<legend>Setting</legend>
+<label for="strict"><input type="radio" name="mode" id="strict" checked><span><b>Strict</b>Each title supplies one letter. This is the official rule, and 842 people have passed it.</span></label>
+<label for="loose"><input type="radio" name="mode" id="loose"><span><b>Permissive</b>One title can supply several letters. This lets in 1,129 people.</span></label>
+</fieldset>
+</div>
+<div id="who" role="status"></div>
+</div>
+</section>
+
+<style>
+.jar{list-style:none;margin:0;padding:0}
+.jar li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;padding:9px 0}
+.jar li>b{font:400 27px/44px Shrikhand,Georgia,serif;height:44px;text-align:center;border-radius:22px;background:#4f7d24;color:#fdffe6}
+.jar small{display:block;font-size:14px;opacity:.78;line-height:1.35}
+.jar mark{background:none;color:var(--red);font-weight:800}
+.dill .jar mark{color:var(--lime)}.dill .jar li>b{background:var(--lime);color:#17260d}
+.jar .none>b{background:none;box-shadow:inset 0 0 0 2px currentColor;color:var(--red)}
+.rules{margin:18px 0 0;padding-left:1.2em}.rules li{margin-bottom:12px;padding-left:4px}
+</style>
+<section class="band dill" id="pickle"><div class="two">
+<div>
+<h2>What counts as a pickle</h2>
+<p style="margin-top:18px">A pickle is six papers by one author, whose titles between them supply words beginning with P, I, C, K, L and E.</p>
+<ol class="rules">
+<li><b>One paper per letter.</b> A title with several useful words still fills one slot.</li>
+<li><b>Function words don’t count.</b> “In”, “is”, “can” and “like” are not achievements.</li>
+<li><b>Hyphenated words count by their first letter.</b> “Know-how” is a K. “Well-known” is a W.</li>
+<li><b>Co-authors each receive full credit.</b> Nobody has found a dignified way to divide a pickle.</li>
+</ol>
+</div>
+<div>
+<h3>Example: David Lewis, pickled in 2001</h3>
+<ul class="jar">
+<li><b>P</b><span>Marshall and <mark>P</mark>arsons on ‘Intrinsic’<small>Philosophy and Phenomenological Research, 2001</small></span></li>
+<li><b>I</b><span>Defining ‘<mark>I</mark>ntrinsic’<small>Philosophy and Phenomenological Research, 1998</small></span></li>
+<li><b>C</b><span><mark>C</mark>ausation as Influence<small>Journal of Philosophy, 2000</small></span></li>
+<li><b>K</b><span>Elusive <mark>K</mark>nowledge<small>Australasian Journal of Philosophy, 1996</small></span></li>
+<li><b>L</b><span>Counterpart Theory, Quantified Modal <mark>L</mark>ogic, and Extra Argument Places<small>Analysis, 1993</small></span></li>
+<li><b>E</b><span>Sleeping Beauty: Reply to <mark>E</mark>lga<small>Analysis, 2001</small></span></li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.row{display:grid;grid-template-columns:minmax(0,1fr) 128px 62px 96px;gap:10px;align-items:center}
+.head{font-weight:600;font-size:14px;color:var(--soft);padding:6px 0;border-bottom:2px solid var(--ink)}
+.row>:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+#list h3{font-size:16px;background:var(--brine);padding:8px 12px;margin:0;border-radius:6px}
+#list details{border-bottom:1px solid var(--line)}#list details+h3{margin-top:18px}
+summary{cursor:pointer;padding:11px 0;min-height:44px;list-style:none}summary::-webkit-details-marker{display:none}
+summary>:first-child{font-weight:600}summary:hover>:first-child{text-decoration:underline;text-underline-offset:3px}
+summary>:first-child::before{content:"";display:inline-block;border:5px solid transparent;border-left:8px solid var(--red);margin-right:6px;transition:transform .15s}
+details[open]>summary>:first-child::before{transform:rotate(90deg) translate(2px,3px)}
+.gh i{display:inline-block;width:8px;height:20px;border-radius:5px;background:#5c8a2a;margin-left:3px;vertical-align:-4px;transform:rotate(8deg)}.gh i:first-of-type{margin-left:9px}
+.open{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:4px 40px;padding:4px 0 22px 14px}
+button{font:inherit;font-weight:600;min-height:48px;padding:10px 24px;border-radius:24px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;margin-top:22px}
+@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr) 54px 50px 52px;gap:6px;font-size:15px}.head{font-size:13px;align-items:end;line-height:1.2}.gh i{display:none}}
+</style>
+<section class="band" id="ranking">
+<h2>Where pickles are concentrated</h2>
+<p style="margin-top:18px">Picklers are grouped by how many separate pickles their papers can make, using each paper once, and listed alphabetically within each group. Select a name to inspect the pickle.</p>
+<div>
+<div class="row head"><span>Pickler</span><span>Pickles</span><span>Papers</span><span>First pickled</span></div>
+<div id="list"><noscript><p>The full list needs JavaScript, for which we apologise.</p></noscript></div>
+<button id="more" type="button">Show more picklers</button>
+</div>
+</section>
+
+<style>
+textarea{width:100%;font:inherit;padding:14px 16px;border-radius:14px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);min-height:270px;resize:vertical;display:block;margin-top:8px}
+#yours .jar small{opacity:.85}#yours mark{color:inherit;text-decoration:underline;text-decoration-thickness:3px}
+#yours .none>b{color:var(--ink)}
+</style>
+<section class="band brine" id="yours">
+<h2>Check your own titles</h2>
+<div class="two" style="margin-top:20px">
+<div><p>For anyone whose best work postdates 2024, or who would like to know before submitting.</p>
+<label for="t" style="font-weight:600">Paste your paper titles, one per line</label>
+<textarea id="t" spellcheck="false">Against Perceptual Modesty
+Infallibilism for Cowards
+The Cost of Being Reasonable
+Moral Luck and Parking
+Evidence Nobody Asked For
+What We Owe to Our Referees</textarea>
+<p style="margin-top:8px;font-size:15px">The titles above are made up. Replace them with yours.</p></div>
+<div><h3 id="v" role="status" style="font-size:24px"></h3><ul class="jar" id="r"></ul></div>
+</div></section>
+
+<style>
+.bars{margin:14px 0 0}.bars div{display:grid;grid-template-columns:minmax(0,1fr) 58px;gap:0 10px;margin-bottom:11px;font-size:16px}
+.bars span{grid-column:1/-1}.bars i{height:22px;border-radius:11px;background:linear-gradient(#7ba636,#4f7d24);align-self:center}.bars b{text-align:right;font-variant-numeric:tabular-nums}
+.bars .hot i{background:var(--red)}
+.need div{grid-template-columns:34px minmax(0,1fr) 62px;margin-bottom:9px}.need span{grid-column:auto;font:400 25px/30px Shrikhand,Georgia,serif}.need i{height:26px;border-radius:13px}
+</style>
+<section class="band" id="k">
+<h2>Everyone needs a K</h2>
+<div class="two" style="margin-top:20px">
+<div>
+<p>Only 6,876 of the 92,177 titles contain a word beginning with K, about one in thirteen. Nearly seven in ten of those come from Kant or some form of the word “know”. Kantians and epistemologists therefore enjoy a structural advantage, which we have decided not to correct for.</p>
+<h3 style="margin-top:28px">3,060 philosophers are one letter short</h3>
+<div class="bars need">
+<div class="hot"><span>K</span><i style="width:100%"></i><b>1,881</b></div>
+<div><span>L</span><i style="width:32.5%"></i><b>611</b></div>
+<div><span>I</span><i style="width:13.6%"></i><b>255</b></div>
+<div><span>E</span><i style="width:9.8%"></i><b>186</b></div>
+<div><span>C</span><i style="width:3.6%"></i><b>68</b></div>
+<div><span>P</span><i style="width:3.1%"></i><b>59</b></div>
+</div>
+<p class="note">Number of authors with the other five letters who lack only this one. The most published of them is Philip Pettit, with 47 papers and no K.</p>
+<h3 style="margin-top:28px">Advice for early-career picklers</h3>
+<p>If neither Kant nor knowledge appeals, reply to someone. Both of Graham Priest’s Ks come from responses, to Constance Kassor and Koji Tanaka. Elliott Sober got one by commenting on Benjamin Kerr. Kit Fine’s only K is his response to Kathrin Koslicki.</p>
+</div>
+<div>
+<h3>Where to place your K</h3>
+<p class="note">Share of titles containing a K word, for selected journals with at least 150 articles in the data.</p>
+<div class="bars">
+<div class="hot"><span>Kantian Review</span><i style="width:100%"></i><b>78%</b></div>
+<div class="hot"><span>Kant-Studien</span><i style="width:98.5%"></i><b>77%</b></div>
+<div><span>Archiv für Geschichte der Philosophie</span><i style="width:25.5%"></i><b>20%</b></div>
+<div><span>European Journal of Philosophy</span><i style="width:22.8%"></i><b>18%</b></div>
+<div><span>Journal of the History of Philosophy</span><i style="width:21%"></i><b>16%</b></div>
+<div><span>Episteme</span><i style="width:18.6%"></i><b>15%</b></div>
+<div><span>Philosophical Review</span><i style="width:12.7%"></i><b>10%</b></div>
+<div><span>Mind</span><i style="width:8.2%"></i><b>6%</b></div>
+<div><span>Journal of Political Philosophy</span><i style="width:1%;border-radius:3px"></i><b>0.5%</b></div>
+</div>
+</div>
+</div></section>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 48px;margin-top:26px!important}
+.facts b.n{display:block;font:400 clamp(44px,6vw,64px)/1 Shrikhand,Georgia,serif;color:var(--lime);margin-bottom:8px}
+.ones{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px 48px}.ones u{text-decoration:none;font-weight:800;color:var(--lime);font-size:1.25em}
+.ones small{display:block;font-size:14px;color:#c9d8a4}
+</style>
+<section class="band dill" id="context">
+<h2>Further context</h2>
+<div class="facts">
+<div><b class="n">8</b><h3>Pickles by one person</h3><p>Duncan Pritchard leads the field. All ten of his K titles contain the word “knowledge”, so he may simply have wanted it more.</p></div>
+<div><b class="n">2</b><h3>Pickled within a calendar year</h3><p>Elliott Sober managed all six letters in 2002, and Graham Priest did the same in 2013.</p></div>
+<div><b class="n">27</b><h3>Nothing wasted</h3><p>These picklers have exactly six papers in our records, and every one of them supplies a letter.</p></div>
+<div><b class="n">84</b><h3>Pickled in order</h3><p>These authors published their P, I, C, K, L and E in that sequence, in six different years. We cannot rule out that some of them did it on purpose.</p></div>
+<div><b class="n">5</b><h3>Pickles by Anonymous</h3><p>Anonymous has 136 papers and five complete pickles, and would tie for fifth place. We have left them off the ranking because we could not confirm their affiliation.</p></div>
+<div><b class="n">0</b><h3>Departments ranked</h3><p>Credit stays with the pickler. A department that wants a pickle will have to hire one.</p></div>
+</div>
+<div style="margin-top:56px">
+<h3 style="font-size:24px">Whole pickles in a single title</h3><p>Six titles out of 92,177 supply all six letters unaided.</p>
+<ul class="ones">
+<li><u>P</u>art V of Spinoza’s <u>E</u>thics: <u>I</u>ntuitive <u>K</u>nowledge, <u>C</u>ontentment of Mind, and Intellectual <u>L</u>ove of God<small>Kristin Primus, Philosophy Compass, 2022</small></li>
+<li><u>C</u>ollective <u>L</u>ove as <u>P</u>ublic Freedom: Dancing Resistance. <u>E</u>hrenreich, Arendt, <u>K</u>risteva, and <u>I</u>dle No More<small>Allison Weir, Hypatia, 2017</small></li>
+<li>Theory <u>C</u>hoice and Social Choice: Two <u>P</u>roposals to <u>E</u>scape from Arrovian <u>I</u>mpossibility for ‘<u>L</u>arge Scale’ Theory Choices Based on <u>K</u>uhn’s Criteria<small>Cristina Sagrafena, Erkenntnis, 2024</small></li>
+<li>Human <u>I</u>nfection <u>C</u>hallenge Studies in <u>E</u>ndemic Settings and/or <u>L</u>ow-Income and Middle-Income Countries: <u>K</u>ey <u>P</u>oints of Ethical Consensus and Controversy<small>Euzebiusz Jamrozik and Michael J. Selgelid, Journal of Medical Ethics, 2020</small></li>
+<li>A Treatise on Buddhist <u>E</u>pistemology and <u>L</u>ogic Attributed to <u>K</u>long <u>C</u>hen Rab Byams <u>P</u>a (1308–1364) and Its Place in <u>I</u>ndo-Tibetan Intellectual History<small>L. W. J. van der Kuijp, Journal of Indian Philosophy, 2003</small></li>
+<li>An <u>E</u>clectic Berliner <u>L</u>ecturer in the <u>P</u>re-March Era. Spiritualism, <u>I</u>dealism, and <u>C</u>ritique of Hegel in <u>K</u>arl Moritz Kahle<small>Corrado Bertani, Rivista di Storia della Filosofia, 2019</small></li>
+</ul></div>
+<div style="margin-top:52px"><h3 style="font-size:24px">The Pickler’s Annual</h3><p>A yearly selection of the finest papers with “pickle” in the title. In 30 of the 33 years there were none.</p>
+<ul class="ones">
+<li>Moral Pickles, Moral Dilemmas, and the Obligation Preface Paradox<small>Daniel Immerman, Philosophical Studies, 2019</small></li>
+<li>A Plantingian Pickle for a Darwinian Dilemma: Evolutionary Arguments Against Atheism and Normative Realism<small>Daniel Crow, Ratio, 2016</small></li>
+<li>Sources and Leapfrogging, Reply to Pickles<small>Richard Holton, Mind, 1995. Selection under review, as Pickles appears to be a person.</small></li>
+</ul></div>
+</section>
+
+<section class="band" id="why">
+<h2>Why?</h2>
+<div class="facts">
+<div><h3>To help departments make their case</h3><p>Deans like a number, and until now no department could tell its dean how many picklers it employs.</p></div>
+<div><h3>To help prospective students</h3><p>Nobody should choose a supervisor without knowing whether that supervisor has a K.</p></div>
+<div><h3>To inform the profession</h3><p>A record 95 people completed their first pickle in 2021. We take this as evidence that philosophy is improving, or has more papers in it.</p></div>
+</div>
+<p style="margin-top:32px"><b>What it leaves out.</b> Books, chapters, everything published since 2024, and whether the papers are any good. The pickle is a crude measure, and we ask hiring committees not to rely on more than two of them.</p>
+</section>
+
+<section class="band" id="method" style="padding-top:0">
+<h2>Method</h2>
+<div class="two" style="margin-top:20px">
+<div>
+<p><b>Data.</b> Titles, authors, journals and years come from two collections that Brian Weatherson built from Web of Science and shared publicly: his <a href="https://github.com/bweatherson/citations">citations repository</a>, and the <a href="https://github.com/bweatherson/quarto-articles/tree/main/blog/title-length">files behind his post on short titles</a>. Together they cover 119 journals from 1992 to 2024. Nineteen of those journals, including Dialectica and Acta Analytica, stop at 2019. Thanks, Brian!</p>
+<p><b>Titles.</b> These are as recorded in the database, so a few contain its typos.</p>
+</div>
+<div>
+<p><b>Names.</b> Older records give initials only. We matched initials to a full name when only one author fitted, and left out about 2,000 records where several did. Two people with exactly the same name count as one pickler, and we congratulate them both. A few people still appear under two versions of their name. Where we knew that someone now uses a different one, we used it.</p>
+<p><b>Small numbers.</b> A single paper about Kant can lift an author from unranked to joint 136th. The ranking is best read as a rough sketch, or not read.</p>
+</div>
+</div></section>
+
+<footer class="band brine" style="padding-block:28px"><p style="margin-block:0;max-width:none">Publishing for the Pickle is a parody of <a href="https://recognizedresearchinphilosophy.com">Recognized Research in Philosophy</a> and has no connection with it. No cucumbers were ranked.</p></footer>
+
+<!-- Phrases the page fills in as people use it. Edit the wording, but keep anything in {curly brackets}. -->
+<div id="phrases" hidden>
+<p data-w="yes">Yes.</p>
+<p data-w="yesLine">{name} has pickled, and first did so in {year}. Our records hold {papers}.</p>
+<p data-w="yesMany">{name} has pickled {count}, starting in {year}. Our records hold {papers}.</p>
+<p data-w="no">Not yet.</p>
+<p data-w="noLine">{name} has {count} of the six letters from {papers}, and still needs {letters}.</p>
+<p data-w="noneLine">{name} has none of the six letters, from {papers}.</p>
+<p data-w="shortLine">{name} has all six letters, but not in six different papers. Our records hold {papers}. The permissive setting would let them through.</p>
+<p data-w="looseLine">{name} has pickled, permissively, and needed only {titles} to do it. Our records hold {papers}.</p>
+<p data-w="gap">No title yet</p>
+<p data-w="used">Only in a title already used</p>
+<p data-w="nobody">Nobody with that surname is in our records. They may publish mainly in books or in other journals, or have started after 2024. They can still check their own titles below.</p>
+<p data-w="try">Or try one of these:</p>
+<p data-w="checkEmpty">An empty jar.</p>
+<p data-w="checkYes">That’s a pickle. Congratulations.</p>
+<p data-w="checkOne">Five letters out of six. You need {letters}.</p>
+<p data-w="checkSome">{count} of six letters so far.</p>
+<p data-w="checkGap">Not yet.</p>
+<p data-w="tipP">Perception, paradox and Plato are all available.</p>
+<p data-w="tipI">Identity, induction and intuition are all available.</p>
+<p data-w="tipC">Consciousness, causation and critique are all available.</p>
+<p data-w="tipK">Knowledge, Kant, kinds and killing are the popular choices.</p>
+<p data-w="tipL">Logic, language and love are all available.</p>
+<p data-w="tipE">Ethics, evidence and evil are all available.</p>
+</div>
+
+<script src="picklers.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id), L='PICKLE', N=['no','one','two','three','four','five','six','seven','eight','nine','ten'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const fold=s=>s.replace(/[øØ]/g,'o').replace(/[æÆ]/g,'ae').replace(/ß/g,'ss').replace(/[łŁ]/g,'l').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const say=(k,v={})=>document.querySelector(`[data-w=${k}]`).textContent.replace(/\{(\w+)\}/g,(m,x)=>v[x]??m);
+const up=s=>s[0].toUpperCase()+s.slice(1), an=l=>('ILE'.includes(l)?'an ':'a ')+l;
+const and=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' and '+a.at(-1);
+const papers=n=>n===1?'one paper':(N[n]||n)+' papers';
+const mark=(t,i)=>esc(t.slice(0,i))+'<mark>'+esc(t[i])+'</mark>'+esc(t.slice(i+1));
+const jar=p=>'<ul class="jar">'+p.map((r,n)=>r&&r.length>2?`<li><b>${L[n]}</b><span>${mark(r[0],r[1])}<small>${esc(JOURNALS[r[2]])}, ${r[3]}</small></span></li>`:`<li class="none"><b>${L[n]}</b><span>${esc(say(r?'used':'gap'))}</span></li>`).join('')+'</ul>';
+
+/* permissive jar: one row per title, with every letter it supplies */
+const pot=(titles,gaps)=>'<ul class="jar pot">'+titles.map(([t,at,j,y])=>{
+  let h='',k=0;for(const i of at.filter(i=>i>=0).sort((a,b)=>a-b)){h+=esc(t.slice(k,i))+'<mark>'+esc(t[i])+'</mark>';k=i+1}
+  return `<li><span class="ls">${[...L].map((l,i)=>at[i]<0?'':`<b>${l}</b>`).join('')}</span><span>${h+esc(t.slice(k))}<small>${esc(JOURNALS[j])}, ${y}</small></span></li>`}).join('')
+  +(gaps.length?`<li class="none"><span class="ls">${gaps.map(l=>`<b>${l}</b>`).join('')}</span><span>${esc(say('gap'))}</span></li>`:'')+'</ul>';
+const pool=r=>r.map((x,i)=>x.length>2&&[x[0],r.map((y,k)=>k===i?x[1]:y.length===2&&y[0]===i?y[1]:-1),x[2],x[3]]).filter(Boolean);
+
+/* look someone up: people/a.js to people/z.js hold every author, by first letter of surname */
+const shelf={},waiting={};
+window.people=(l,rows)=>{shelf[l]=rows};
+const fetchShelf=l=>shelf[l]?Promise.resolve(shelf[l]):waiting[l]??=new Promise(done=>{const t=document.createElement('script');t.src='people/'+l+'.js';t.onload=()=>done(shelf[l]||[]);t.onerror=()=>{delete waiting[l];done([])};document.head.append(t)});
+let found=[];
+const samples=['Maegan Fairchild','Timothy Williamson','Jennifer Nagel','Kit Fine'];
+const chips=(a,lead)=>$('hits').innerHTML=(lead?`<p class="note" style="margin:4px 0 0;width:100%">${esc(lead)}</p>`:'')+a.map(n=>`<button type="button" data-n="${esc(n)}">${esc(n)}</button>`).join('');
+let shown=null;
+function verdict(rec){
+  shown=rec;const [n,c,r,few]=rec;let head,line,jars;
+  if($('loose').checked){
+    const need=few?[]:[...L].filter((l,i)=>r[i]===0);
+    line=few?say('looseLine',{name:n,titles:few.length===1?'one title':N[few.length]+' titles',papers:papers(c)}):need.length===6?say('noneLine',{name:n,papers:papers(c)}):say('noLine',{name:n,count:N[6-need.length],papers:papers(c),letters:and(need.map(an))});
+    $('who').innerHTML=`<p class="verdict">${esc(say(few?'yes':'no'))}</p><p>${esc(line)}</p>`+(need.length===6?'':pot(few||pool(r),need));return}
+  if(typeof r==='number'){const [,,year,j]=PICKLERS[r];jars=j;head='yes';line=say(j.length>1?'yesMany':'yesLine',{name:n,year,count:j.length===2?'twice':N[j.length]+' times',papers:papers(c)})}
+  else{const need=[...L].filter((l,i)=>r[i]===0),have=6-need.length;jars=have?[r]:[];head='no';line=say(!have?'noneLine':need.length?'noLine':'shortLine',{name:n,count:N[have],papers:papers(c),letters:and(need.map(an))})}
+  $('who').innerHTML=`<p class="verdict">${esc(say(head))}</p><p>${esc(line)}</p>`+jars.map(jar).join('');
+}
+async function look(open){
+  const raw=$('q').value.trim(),t=fold(raw).split(/[^a-z]+/).filter(Boolean);
+  if(!t.some(x=>x.length>1)){$('who').innerHTML='';chips(samples,say('try'));shown=null;return}
+  const rows=(await Promise.all([...new Set(t.map(x=>x[0]))].map(fetchShelf))).flat();
+  if($('q').value.trim()!==raw)return;
+  const seen=new Set(),score=(w,n)=>{const z=t.at(-1);return fold(n).split(' ').at(-1)===z?0:w.at(-1)===z?1:w.at(-1).startsWith(z)?2:3};
+  found=rows.filter(r=>!seen.has(r[0]+r[1])&&seen.add(r[0]+r[1])).map(r=>[r,fold(r[0]+' '+(r[4]||'')).split(/[^a-z]+/).filter(Boolean)])
+    .filter(([,w])=>t.every(x=>w.some(y=>y.startsWith(x)||y.length===1&&x.startsWith(y)))&&t.some(x=>w.slice(1).concat(w.length<2?w:[]).some(y=>y.length>1&&y.startsWith(x))))
+    .sort((a,b)=>score(a[1],a[0][0])-score(b[1],b[0][0])||b[0][1]-a[0][1]).map(x=>x[0]);
+  const exact=found.filter(r=>fold(r[0])===fold(raw)),pick=exact.length===1?exact[0]:found.length===1||open?found[0]:null;
+  if(!found.length){chips([]);$('who').innerHTML=`<p>${esc(say('nobody'))}</p>`;shown=null;return}
+  chips(found.length===1||exact.length===1?[]:found.slice(0,10).map(r=>r[0]));
+  if(pick)verdict(pick);else{$('who').innerHTML='';shown=null}
+}
+$('q').addEventListener('input',()=>look());
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')look(true)});
+$('hits').addEventListener('click',e=>{const n=e.target.closest('button')?.dataset.n;if(n){$('q').value=n;look(true)}});
+
+for(const id of['strict','loose'])$(id).addEventListener('change',()=>shown&&verdict(shown));
+
+/* ranking */
+const size={};for(const p of PICKLERS)size[p[3].length]=(size[p[3].length]||0)+1;
+let show=14;
+function list(){
+  let last=0,h='';
+  for(const [n,c,year,jars] of PICKLERS.slice(0,show)){
+    if(jars.length!==last){last=jars.length;h+=`<h3>${up(N[last])} pickle${last>1?'s':''} (${size[last]})</h3>`}
+    h+=`<details><summary class="row"><span>${esc(n)}</span><span class="gh">${jars.length}${'<i></i>'.repeat(jars.length)}</span><span>${c}</span><span>${year}</span></summary><div class="open">${jars.map(jar).join('')}</div></details>`}
+  $('list').innerHTML=h;$('more').hidden=PICKLERS.length<=show;
+}
+$('more').addEventListener('click',()=>{show+=show<41?27:200;list()});
+
+/* checker: same rules as the ranking */
+const STOP=new Set("in into inside is isn't isnt it its it's itself if i'm i've i'll ii iii iv ix can can't cant cannot could couldn't per let let's lets lest least less like each either else every even ever et al la le les lo las los leur leurs lui el en es est ein eine einer eines einem einen er entre elle elles e ed egli im ihr ihre ist il ils io ich ce ces cet cette comme chez contre con come como cum che chi ci cui cio par pas pour por para pro pero piu plus pi".split(' '));
+function letters(t){
+  const out={},s=t.replace(/’/g,"'");
+  for(const m of s.matchAll(/[\p{L}\p{M}][\p{L}\p{M}'\-]*/gu)){
+    let w=m[0],at=m.index;const e=/^(?:l|d|qu|s|n|c|j|dell|nell|sull|all|dall|un)'(?=\p{L}{2})/iu.exec(w);if(e){at+=e[0].length;w=w.slice(e[0].length)}
+    w=w.replace(/['\-]+$/,'');const f=fold(w),c=f[0]?.toUpperCase();
+    if(f.length>1&&!STOP.has(f)&&L.includes(c)&&!(c in out))out[c]=at}
+  return out}
+function check(){
+  const ts=[...new Set($('t').value.split('\n').map(s=>s.trim()).filter(Boolean))],ps=ts.map(letters),own={},got={};
+  const seat=(l,seen)=>ps.some((p,i)=>l in p&&!seen.has(i)&&(seen.add(i),!(i in own)||seat(own[i],seen))&&(own[i]=l,true));
+  for(const l of L)seat(l,new Set());
+  for(const i in own)got[own[i]]=+i;
+  const miss=[...L].filter(l=>!(l in got));
+  $('v').textContent=!ts.length?say('checkEmpty'):!miss.length?say('checkYes'):miss.length===1?say('checkOne',{letters:an(miss[0])}):say('checkSome',{count:up(N[6-miss.length])});
+  $('r').innerHTML=[...L].map(l=>l in got?`<li><b>${l}</b><span>${mark(ts[got[l]],ps[got[l]][l])}</span></li>`:`<li class="none"><b>${l}</b><span>${esc(say('checkGap'))}<small>${esc(say('tip'+l))}</small></span></li>`).join('');
+}
+$('t').addEventListener('input',check);
+
+/* keep what was typed if the page reloads after an update */
+const hot=window.claude?.hot;
+function start(d){if(d?.t!=null)$('t').value=d.t;if(d?.q)$('q').value=d.q;if(d?.m)$('loose').checked=true;list();check();look(!!d?.q);if(!d?.q)fetchShelf('n').then(a=>{const r=a.find(p=>p[0]==='Jennifer Nagel');if(r&&!shown&&!$('q').value)verdict(r)})}
+hot?.snapshot?.(()=>({t:$('t').value,q:$('q').value,m:$('loose').checked}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>
